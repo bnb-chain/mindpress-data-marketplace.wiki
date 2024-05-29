@@ -4,6 +4,7 @@
 
 
 ## 2. Features
+As an image stock, sellers can upload and list photos for sale, while buyers can search for images they like, buy, and download the original files.
 
 Seller
 
