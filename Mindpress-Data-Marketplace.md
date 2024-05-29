@@ -9,16 +9,16 @@ Seller
 
 
 
-* **Upload objects (e.g. images) to BNB Greenfield: **Sellers can upload multiple images to BNB Greenfield at once under the BSC network.
-* **List objects on the BNB Smart Chain: **Sellers can list their uploaded images for sale on the BSC network and begin selling download/view permissions to buyers to earn money.
+* **Upload objects (e.g. images) to BNB Greenfield:** Sellers can upload multiple images to BNB Greenfield at once under the BSC network.
+* **List objects on the BNB Smart Chain:** Sellers can list their uploaded images for sale on the BSC network and begin selling download/view permissions to buyers to earn money.
 
 Buyer
 
 
 
 * **Search objects:** Buyers can search for objects by name and category ID to find what they want.
-* **Buy objects: **Buyers can purchase objects and obtain download/view permission. 
-* **Download objects: **Buyers can download/view their purchased objects.
+* **Buy objects:** Buyers can purchase objects and obtain download/view permission. 
+* **Download objects:** Buyers can download/view their purchased objects.
 
 
 ## 3. Benefits after Greenfield V1.6&1.7 updates
