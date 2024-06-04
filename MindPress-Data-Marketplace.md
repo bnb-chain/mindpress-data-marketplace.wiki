@@ -15,6 +15,7 @@ _Seller_
 
 
 
+
 * **Upload objects (e.g. images) to BNB Greenfield:** Sellers can upload multiple images to BNB Greenfield at once under the BSC network.
 * **List objects on the BNB Smart Chain:** Sellers can list their uploaded images for sale on the BSC network and begin selling download/view permissions to buyers to earn money.
 
@@ -205,20 +206,23 @@ To solve her problem with resource mirroring, Alice should complete the followin
 2. Bind the group with the object on Greenfield by MindPress Marketplace contract.
 3. List the group on the BSC data marketplace smart contract, setting the price while the binding is complete.
 
+![image10](https://github.com/bnb-chain/mindpress-data-marketplace/assets/165376388/2dd0d43d-21a4-4906-b8ea-7c891713e604)
 
-![alt_text](images/image5.png "image_tooltip")
+
 
 
 To access data assets from BSC
 
 
-![alt_text](images/image6.png "image_tooltip")
+![image8](https://github.com/bnb-chain/mindpress-data-marketplace/assets/165376388/24a02829-dd22-4d1f-bb0d-f25814142db1)
+
 
 
 Bob should spend a certain amount of BNB, buying permission to become a member of the group so that he can download the object.
 
 
-![alt_text](images/image7.png "image_tooltip")
+![image10](https://github.com/bnb-chain/mindpress-data-marketplace/assets/165376388/825e9195-5189-4618-a417-821d87b7f8f2)
+
 
 
 <h4>6.3 Architecture Diagram</h4>
@@ -237,7 +241,8 @@ At the top of the Greenfield ecosystem is the Application Layer. This layer cons
 * Greenfield Cross-Chain Framework
 
 
-![alt_text](images/image8.png "image_tooltip")
+
+![image4](https://github.com/bnb-chain/mindpress-data-marketplace/assets/165376388/a940de42-07c3-46fc-9183-7910a347b4c2)
 
 
 MindPress Data Marketplace is built on Greenfield ecosystem, including three transaction types below.
@@ -245,9 +250,11 @@ MindPress Data Marketplace is built on Greenfield ecosystem, including three tra
 
 
 * Create Space
+![image7](https://github.com/bnb-chain/mindpress-data-marketplace/assets/165376388/7da41b74-5fd6-481d-856e-1f3960986929)
 
 
-![alt_text](images/image9.png "image_tooltip")
+
+
 
 
 
@@ -255,15 +262,16 @@ MindPress Data Marketplace is built on Greenfield ecosystem, including three tra
 * List Object
 
 
-![alt_text](images/image10.png "image_tooltip")
+![image9](https://github.com/bnb-chain/mindpress-data-marketplace/assets/165376388/f2fcc708-070c-4df7-88bb-dd508476a816)
 
 
 
 
 * Buy Object
 
+![image5](https://github.com/bnb-chain/mindpress-data-marketplace/assets/165376388/46851341-10ed-42e3-bf9f-eff0deb2026e)
 
-![alt_text](images/image11.png "image_tooltip")
+
 
 
 <h4>6.4 Technical Considerations</h4>
