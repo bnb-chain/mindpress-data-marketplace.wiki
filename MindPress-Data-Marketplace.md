@@ -271,8 +271,8 @@ MindPress Data Marketplace is built on Greenfield ecosystem, including three tra
 
 
 
-* **CrossChain Design: **Application data is recorded on the BSC chain, objects/buckets, and their access rights are recorded on the Greenfield chain. The relayers automatically relay cross-chain packages and cross-chain ack packages between BSC and Greenfield, and MindPress contracts are able to update the application state via Greenfield contract callbacks.
-* **Stateless Design: **The MindPress Data Marketplace is engineered to be stateless. The data query and object permission control involved in the application can only be interacted through the BSC chain.
+* **CrossChain Design:** Application data is recorded on the BSC chain, objects/buckets, and their access rights are recorded on the Greenfield chain. The relayers automatically relay cross-chain packages and cross-chain ack packages between BSC and Greenfield, and MindPress contracts are able to update the application state via Greenfield contract callbacks.
+* **Stateless Design:** The MindPress Data Marketplace is engineered to be stateless. The data query and object permission control involved in the application can only be interacted through the BSC chain.
 
 <h4>6.5 Upcoming Changes</h4>
 
